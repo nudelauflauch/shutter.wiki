@@ -1,9 +1,13 @@
 # Shutters Wiki
 Welcome to the wiki-site of Shutters. Everything you want to know about shutters and its functionalities is listed here.\
 Summary:
-[BlockStates](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#block-states) – [Connectivity & Double Shutters](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#connectivity-and-double-shutters) – [Redstone Usage](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#redstone-usage) – [Special Shutters](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#special-shutters)
+* [BlockStates](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#block-states)
+* [Connectivity & Double Shutters](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#connectivity-and-double-shutters)
+* [Redstone Usage](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#redstone-usage)
+* [Special Shutters](https://github.com/nudelauflauch/shutter-wiki/tree/main?tab=readme-ov-file#special-shutters)
 
 
+***
   ### What on earth is this shutter-thing doing?
   With this mod a new type of furniture is to be added. \
   For every wood type a shutter type can be crafted with \
@@ -23,6 +27,8 @@ Summary:
 on the left: normal placement – on the right: placed while sneaking
 
 </details>
+
+***
 
   ### Block States
   The two opening states are: \
@@ -47,6 +53,8 @@ all open
 
 </details>
 
+***
+
   ### Connectivity and Double Shutters
   All the different shutter types can be connected \
   vertically, creating a shutter as high as can be! \
@@ -64,7 +72,7 @@ on the left: normal shutter – on the right: enormous shutter
 
 </details>
 
-
+***
   ### Redstone Usage
   Powering the shutter will open it. \
   Since 2.1.2 comparators detect a redstone signal, \
@@ -72,6 +80,8 @@ on the left: normal shutter – on the right: enormous shutter
   • closed — Redstone signal 0 \
   • half opened — Redstone signal 7 \
   • fully opened — Redstone signal 15
+
+***
 
   ### Special Shutters
   • Iron Shutter: like a iron door, only openes with redstone \
